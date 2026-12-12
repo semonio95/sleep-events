@@ -1,0 +1,231 @@
+{
+ "asof": "13 dicembre 2026",
+ "events": [
+  {
+   "id": "ssw4",
+   "name": "Super Skill Week Part 4",
+   "start": [
+    2026,
+    12,
+    7
+   ],
+   "end": [
+    2026,
+    12,
+    14
+   ],
+   "where": "Tutte le isole",
+   "bonus": [
+    "I Pokémon con specialità Skill attivano la skill principale 1,5 volte più spesso.",
+    "Quando si attiva, la skill vale 3 livelli in più, fino al massimo di quella skill.",
+    "Mini Candy Boost: ogni caramella dà il doppio dell'esperienza ma costa 4 volte i Dream Shard. Massimo 50 caramelle al giorno.",
+    "Growlithe e Arcanine di Hisui debuttano dalle 15:00 del 7 dicembre e sono i più facili da incontrare. Anche gli altri Pokémon Skill compaiono più spesso.",
+    "Compaiono anche Pokémon di tipi di sonno diversi dal tuo."
+   ],
+   "prep": [
+    "Metti da parte i Dream Shard e non aprire i Dream Cluster: con il Mini Candy Boost ogni caramella ne costa 4 volte tanti.",
+    "Tieni caramelle e Handy Candy per quella settimana: valgono doppio.",
+    "Conserva i biscotti: compaiono più Pokémon Skill, e dall'8 al 10 c'è anche New Moon Day."
+   ],
+   "during": [
+    "Metti in squadra più Pokémon Skill che puoi, tenendo almeno un raccoglitore di ingredienti per cucinare.",
+    "Usa il Mini Candy Boost sui Pokémon che terrai a lungo. Non finire tutto il primo giorno: tienine per un Pokémon Skill nuovo preso in settimana.",
+    "Conta solo il sonno registrato durante l'evento. Un Pokémon già in squadra può non avere il bonus alla prima attivazione.",
+    "In negozio dalle 6:00 del 7 dicembre alle 3:59 del 15 ci sono gli Skill Week Bundle Vol. 4. S, 250 diamanti, fino a tre: 5 Poké Biscuit e 5 Handy Candy S. M, 1.200 diamanti, uno solo: 6 Great Biscuit, 7 Poké Biscuit, 2 Growlithe (Hisuian Form) Incense e 1 Fire Stone. L, 3.000 diamanti, uno solo: 3 Ultra Biscuit, 10 Great Biscuit, 1 Main Skill Seed, 4 Growlithe (Hisuian Form) Incense, 80 Growlithe Candy e 2 Handy Candy M.",
+    "Il Growlithe (Hisuian Form) Incense fa incontrare Growlithe di Hisui nelle isole dove compare, e Greengrass Isle è una di queste.",
+    "Nelle stesse date c'è il Pokémon Raising Bundle (Growlithe) Vol. 1, 1.200 diamanti, uno solo: 4 Great Biscuit, 2 Growth Incense, 70 Growlithe Candy e 1 Main Skill Seed (Growlithe), che alza di un livello la skill principale di Growlithe o Arcanine, anche di Hisui."
+   ],
+   "skillWeek": true,
+   "candyBoost": {
+    "shard": 4,
+    "cap": 50,
+    "name": "Mini Candy Boost"
+   },
+   "team": {
+    "spec": "skill",
+    "skillRate": 1.5,
+    "skillLv": 3
+   },
+   "featuredWhere": "Greengrass Isle",
+   "featured": [
+    "Growlithe di Hisui",
+    "Arcanine di Hisui",
+    "Sandshrew",
+    "Meowth",
+    "Psyduck",
+    "Growlithe",
+    "Slowpoke",
+    "Magnemite",
+    "Eevee",
+    "Igglybuff",
+    "Togepi",
+    "Mareep",
+    "Murkrow",
+    "Misdreavus",
+    "Shuckle",
+    "Heracross",
+    "Treecko",
+    "Plusle",
+    "Minun",
+    "Gulpin",
+    "Wynaut",
+    "Turtwig",
+    "Chimchar",
+    "Drifloon",
+    "Bonsly",
+    "Riolu",
+    "Rufflet",
+    "Hawlucha",
+    "Dedenne",
+    "Noibat",
+    "Togedemaru",
+    "Mimikyu",
+    "Toxel",
+    "Pawmi"
+   ]
+  },
+  {
+   "id": "nmd20",
+   "name": "New Moon Day #20",
+   "start": [
+    2026,
+    12,
+    8
+   ],
+   "end": [
+    2026,
+    12,
+    11
+   ],
+   "where": "Tutte le isole",
+   "kind": "new",
+   "bonus": [
+    "Darkrai può comparire su qualsiasi isola, qualunque sia il tuo tipo di sonno, ma solo nella prima ricerca del giorno.",
+    "Ogni incontro con un Pokémon ad apparizione speciale gli dà 3 punti amicizia anche senza biscotti.",
+    "Nel primo Snack Time del giorno i Pokémon si riempiono più tardi: i primi tre biscotti li mangiano sempre, invece di due.",
+    "Più probabilità di incontrare Pokémon shiny.",
+    "Se Darkrai non compare, la probabilità sale un po' alla ricerca successiva dell'evento."
+   ],
+   "prep": [
+    "Da oggi metti da parte i biscotti, soprattutto Great e Ultra: quei tre giorni sono i migliori del mese per prendere Pokémon.",
+    "Organizzati per una sola sessione di sonno lunga a notte: Darkrai compare solo nella prima ricerca del giorno.",
+    "Decidi se ti serve il bundle New Moon Day Vol. 20 (1.200 diamanti, in negozio dal 7 all'11 dicembre): 1 Ultra, 3 Great, 10 Poké Biscuit e 3 Friend Incense. Uno per account, non è necessario."
+   ],
+   "during": [
+    "Dai i biscotti nel primo Snack Time del giorno: è lì che vale il bonus.",
+    "Finito l'evento Darkrai non si incontra più fino al prossimo New Moon Day."
+   ]
+  },
+  {
+   "id": "holiday26",
+   "name": "Holiday 2026 — Double Dream Shard Research",
+   "start": [
+    2026,
+    12,
+    21
+   ],
+   "end": [
+    2026,
+    12,
+    28
+   ],
+   "where": "Greengrass Isle e Greengrass Isle (Expert)",
+   "areas": [
+    "greengrass"
+   ],
+   "bonus": [
+    "Dream Shard dalla ricerca del sonno: doppi il 21, 22, 23, 24 e 26 dicembre, tripli il 25 e il 27.",
+    "Pokémon di tipo Ghiaccio in squadra: un ingrediente in più a ogni raccolta, skill principale 1,25 volte più spesso e 3 livelli in più quando si attiva.",
+    "I Dream Shard che arrivano dalle skill principali valgono doppio.",
+    "Candy Boost: ogni caramella dà il doppio dell'esperienza e costa 5 volte i Dream Shard, fino a 500 caramelle al giorno. Si accende e si spegne dalla schermata Level Up.",
+    "Lo Snorlax dell'evento ha la bacca Rawst (Ghiaccio) tra le preferite; le altre due sono a sorpresa.",
+    "Snom e Frosmoth debuttano dalle 15:00 del 21 dicembre (Ghiaccio, sonno Dozing) a Greengrass Isle, Snowdrop Tundra e Greengrass Isle (Expert). Debutta anche Riolu con il cappello rosso.",
+    "Dream Gift accanto a Snorlax il 24 e il 25 dicembre, solo se apri il gioco quel giorno.",
+    "Più probabilità di shiny, e compaiono anche Pokémon di tipi di sonno diversi dal tuo.",
+    "Regalo di 1.225 Sleep Point per chi entra tra il 25 dicembre alle 12:00 e il 12 gennaio alle 13:00."
+   ],
+   "prep": [
+    "Lunedì 21 scegli Greengrass Isle: i bonus valgono solo lì.",
+    "Tieni Great e Ultra Biscuit per quella settimana: debuttano Snom e Frosmoth e i Pokémon Ghiaccio compaiono più spesso.",
+    "Non aprire i Dream Cluster prima: con il Candy Boost ogni caramella costa 5 volte i Dream Shard, e in quei giorni dalla ricerca ne arrivano il doppio o il triplo.",
+    "Se hai un Luck Incense tienilo per il 25 o il 27: si somma al bonus, e i Dream Shard di quella ricerca diventano 6 volte tanti."
+   ],
+   "during": [
+    "Metti in squadra i Pokémon Ghiaccio che hai e completa con i più forti.",
+    "I Pokémon con il vestito delle feste non si possono far evolvere.",
+    "Conta solo il sonno registrato durante l'evento. Un Pokémon già in squadra può non avere il bonus alla prima attivazione.",
+    "Dopo l'evento i Pokémon delle feste si trovano solo con gli incensi, fino alle 3:59 del 4 gennaio."
+   ],
+   "candyBoost": {
+    "shard": 5,
+    "cap": 500,
+    "name": "Candy Boost"
+   },
+   "team": {
+    "types": [
+     "ice"
+    ],
+    "skillRate": 1.25,
+    "skillLv": 3,
+    "ingMul": 1.6
+   },
+   "favFixed": [
+    "ice"
+   ],
+   "featuredWhere": "Greengrass Isle",
+   "planNote": "i bonus di Holiday 2026 (Dream Shard doppi e tripli dalla ricerca, Ghiaccio potenziato) valgono solo a Greengrass Isle",
+   "featured": [
+    "Riolu (Holiday)",
+    "Snom",
+    "Frosmoth",
+    "Pikachu (Holiday)",
+    "Eevee (Holiday)",
+    "Spheal (Holiday)",
+    "Vulpix (Alolan Form)",
+    "Ninetales (Alolan Form)",
+    "Spheal",
+    "Sealeo",
+    "Walrein",
+    "Snover",
+    "Abomasnow",
+    "Glaceon",
+    "Togedemaru",
+    "Cetoddle",
+    "Cetitan"
+   ]
+  },
+  {
+   "id": "gsd42",
+   "name": "Good Sleep Day #42",
+   "start": [
+    2026,
+    12,
+    23
+   ],
+   "end": [
+    2026,
+    12,
+    26
+   ],
+   "where": "Tutte le isole",
+   "kind": "full",
+   "bonus": [
+    "Notte di luna piena, giovedì 24: Drowsy Power ×2, esperienza dei Pokémon ×3, +1.000 Sleep Point.",
+    "23 e 25 dicembre: Drowsy Power ×1,5, esperienza ×2, +500 Sleep Point.",
+    "Mew ha un'apparizione speciale su tutte le isole, solo nella prima ricerca del giorno. Ogni incontro gli dà 3 punti amicizia anche senza biscotti.",
+    "Cleffa, Clefairy e Clefable compaiono più spesso, molto di più la notte del 24.",
+    "Compaiono più spesso gli stili di sonno che non hai ancora registrato.",
+    "Nel primo Snack Time del giorno i Pokémon ad apparizione speciale si saziano più tardi."
+   ],
+   "prep": [
+    "Se hai un Growth Incense tienilo per la notte del 24: con il bonus l'esperienza diventa 6 volte tanta.",
+    "Una sola sessione di sonno lunga a notte: Mew compare solo nella prima ricerca del giorno.",
+    "Il Good Sleep Day Bundle Vol. 42 (1.500 diamanti, uno per account, dal 22 al 27 dicembre) ha 9 Great Biscuit e 2 incensi Luck, 2 Growth e 2 Focus. Non è necessario."
+   ],
+   "during": [
+    "La notte del 24 metti in squadra chi vuoi far crescere: l'esperienza è tripla.",
+    "Gli Sleep Point in più arrivano una volta al giorno, non alla seconda sessione."
+   ]
+  }
+ ]
+}
